@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Monisha Raj 👋
 
-<!--
-**monishakumargowda/monishakumargowda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- BE Computer Science Graduate
+- Aspiring IT Professional
+- Learning Python and SQL
+- Interested in Software Development and AI/ML
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- HTML
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+1. Python Calculator
+2. Number Guessing Game
+3. Student Management System
+4. To-Do List Application
+5. Student Database Management System
+
+## Career Goal
+Looking for entry-level IT opportunities.
