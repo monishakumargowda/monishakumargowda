@@ -21,3 +21,9 @@
 
 ## Career Goal
 Looking for entry-level IT opportunities.
+
+## My GitHub Projects
+
+### Python Projects
+
+[Python Basics - My 5 Beginner Projects](https://github.com/monishakumargowda/python-basics)
